@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.log
+.pytest_cache/
+exports/
+sample_data/generated/
+sample_data/captured/
+models/*.pt
+models/*.onnx
